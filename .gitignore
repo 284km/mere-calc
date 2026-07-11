@@ -1,0 +1,5 @@
+*.c
+*.wat
+*.wasm
+mere-calc
+dist/
